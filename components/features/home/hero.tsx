@@ -14,7 +14,7 @@ interface HeroProps {
 }
 
 export function Hero({
-  headline = "Premium E-Commerce Experience",
+  headline = "Nayla Alya Dian gemes",
   subheadline = "Discover our curated collection of high-quality products. Designed for excellence, built for you.",
   ctaText = "Shop Now",
   ctaHref = "/products",
